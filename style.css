@@ -58,3 +58,55 @@
 .products-section .product-image { height:190px; background:#f1f1f1; overflow:hidden; }
 .products-section .product-image img { width:100%; height:100%; display:block; object-fit:contain; object-position:center; padding:0; background:#f1f1f1; }
 @media(max-width:600px){ .products-section .product-image { height:160px; } }
+
+/* Project identity footer: integrated with the original SPORTIX footer */
+.realm-footer {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+  border-top: 1px solid #292b30;
+  border-bottom: 1px solid #292b30;
+  text-align: center;
+}
+.footer-project { text-align: left; }
+.footer-name {
+  color: #fff;
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  font-size: 25px;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 1.4px;
+}
+.footer-credit {
+  color: #92949c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  line-height: 1.8;
+}
+.footer-author {
+  display: block;
+  color: #f20d24;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.footer-brands {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+.footer-brands a { color: #ddd; transition: color .2s ease; }
+.footer-brands a:hover { color: #f20d24; }
+.footer-divider { color: #f20d24; font-size: 13px; }
+@media (max-width: 600px) {
+  .realm-footer { grid-template-columns: 1fr; gap: 12px; padding: 20px 0; text-align: center; }
+  .footer-project { text-align: center; }
+  .footer-brands { justify-content: center; flex-wrap: wrap; }
+}
