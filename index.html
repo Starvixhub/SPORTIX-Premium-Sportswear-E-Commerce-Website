@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SPORTIX - performance sportswear for every move.">
+  <title>SPORTIX | Sportswear Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="top-benefits">
+      <span><b class="benefit-icon">▣</b><span><strong>Free Shipping</strong><small>Over $50</small></span></span>
+      <i></i>
+      <span><b class="benefit-icon">♢</b><span><strong>Secure Payment</strong><small>100% Secure</small></span></span>
+      <i></i>
+      <span><b class="benefit-icon">♧</b><span><strong>24/7 Support</strong><small>Live Chat</small></span></span>
+      <i></i>
+      <span><b class="benefit-icon">⟳</b><span><strong>Easy Returns</strong><small>30 Days Policy</small></span></span>
+    </div>
+    <div class="account-links"><a href="#account">Login</a><span>|</span><a href="#account">Register</a><button class="icon-button" aria-label="Wishlist">♡</button><button class="icon-button cart-mini" aria-label="Shopping cart">🛒<em id="cart-count-top">0</em></button></div>
+  </div>
+
+  <header class="main-header">
+    <a class="brand" href="#" aria-label="SPORTIX home"><span class="brand-mark">▲</span><span>SPORTIX</span></a>
+    <form class="search" id="search-form">
+      <input id="search-input" type="search" placeholder="Search for sportswear, shoes, etc..." aria-label="Search products">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <button class="cart-button" id="cart-button">🛒 <span>MY CART</span><b id="cart-count">0</b></button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <nav class="nav-bar" id="nav-bar">
+    <a class="active" href="#home">Home</a>
+    <a href="#categories">Men⌄</a>
+    <a href="#categories">Women</a>
+    <a href="#categories">Kids</a>
+    <a href="#categories">Sports</a>
+    <a href="#categories">Accessories</a>
+    <a href="#products">Sale <span class="hot">Hot</span></a>
+    <a class="sign-in" href="#account">Sign In / Register</a>
+  </nav>
+
+  <main id="home">
+    <section class="hero" aria-label="Featured collection">
+      <div class="hero-photo"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">THE NEW PERFORMANCE COLLECTION</p>
+        <h1>TRAIN HARD<br><span>LIVE</span> STRONG</h1>
+        <p class="hero-copy">Premium Sportswear<br>for a Better You</p>
+        <a class="primary-button" href="#products">Shop Now <b>→</b></a>
+      </div>
+      <button class="slider-arrow prev" aria-label="Previous slide">‹</button>
+      <button class="slider-arrow next" aria-label="Next slide">›</button>
+      <div class="slider-dots"><button class="dot active" aria-label="Slide 1"></button><button class="dot" aria-label="Slide 2"></button><button class="dot" aria-label="Slide 3"></button></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><h2>Shop By Category</h2><a href="#products">View All <b>→</b></a></div>
+      <div class="category-list">
+        <button class="category active" data-category="Shoes"><img src="assets/category-shoes.jpg" alt=""><span>Shoes</span></button>
+        <button class="category" data-category="T-Shirts"><img src="assets/category-shirts.jpg" alt=""><span>T-Shirts</span></button>
+        <button class="category" data-category="Hoodies"><img src="assets/category-hoodies.jpg" alt=""><span>Hoodies</span></button>
+        <button class="category" data-category="Pants"><img src="assets/category-pants.jpg" alt=""><span>Pants</span></button>
+        <button class="category" data-category="Sports Bra"><img src="assets/category-sports-bra.jpg" alt=""><span>Sports Bra</span></button>
+        <button class="category" data-category="Jackets"><img src="assets/category-jackets.jpg" alt=""><span>Jackets</span></button>
+        <button class="category" data-category="Shorts"><img src="assets/category-shorts.jpg" alt=""><span>Shorts</span></button>
+        <button class="category" data-category="Accessories"><img src="assets/category-accessories.jpg" alt=""><span>Accessories</span></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <h2>Best Sellers</h2>
+        <a href="#products">View All Products <b>→</b></a>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-name="Velocity Runner Shoes" data-category="Shoes">
+          <div class="product-image"><img src="https://shop.therunningcompany.com.au/cdn/shop/files/110476_020_l_wr_56315ff6-0470-463c-b10b-836d62063e71.png?v=1768364422&width=1445" alt="Black running shoes"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">RUNNING / MEN</p><h3>Velocity Runner Shoes</h3><div class="rating">★★★★★ <span>(128)</span></div><p class="price">$79.00</p></div>
+        </article>
+        <article class="product-card" data-name="Essential Cloud Hoodie" data-category="Hoodies">
+          <div class="product-image"><img src="https://merch.eve.com/cdn/shop/files/1_7c8abf2d-9824-43b2-bae8-96ad6c965104_740x.png?v=1770740313" alt="White athletic hoodie"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">TRAINING / UNISEX</p><h3>Essential Cloud Hoodie</h3><div class="rating">★★★★★ <span>(96)</span></div><p class="price">$59.00</p></div>
+        </article>
+        <article class="product-card" data-name="Core Training Tee" data-category="T-Shirts">
+          <div class="product-image"><img src="https://contents.mediadecathlon.com/m15510582/k%24da8d1ff725006cab14803502af015674/regatta-mens-pro-reflective-moisture-wicking-t-shirt-regatta-39ed92ba-d906-4890-bac6-75633630d295.jpg" alt="Black training t-shirt"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">TRAINING / MEN</p><h3>Core Training Tee</h3><div class="rating">★★★★★ <span>(74)</span></div><p class="price">$29.00</p></div>
+        </article>
+        <article class="product-card" data-name="AirFlex Training Runner" data-category="Shoes">
+          <div class="product-image"><img src="https://summitsport.com.au/cdn/shop/collections/y001-2709-3_1200x1200.jpg?v=1669077009" alt="Black running shoes"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">RUNNING / MEN</p><h3>AirFlex Training Runner</h3><div class="rating">★★★★★ <span>(53)</span></div><p class="price">$92.00</p></div>
+        </article>
+        <article class="product-card" data-name="CoreFlex Training Shorts" data-category="Shorts">
+          <div class="product-image"><img src="https://underarmour.scene7.com/is/image/Underarmour/PS1388645-001_HF?bgc=f0f0f0&cache=on%2Con&fmt=jpg&hei=1950&qlt=85&resMode=sharp2&rp=standard-0pad%7CpdpZoomDesktop&scl=0.72&size=1500%2C1500&wid=1836" alt="Black training shorts"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">TRAINING / MEN</p><h3>CoreFlex Training Shorts</h3><div class="rating">★★★★★ <span>(42)</span></div><p class="price">$36.00</p></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No products found. Try another search.</p>
+    </section>
+
+<section class="section products-section latest-section" id="latest-products">
+      <div class="section-heading">
+        <h2>Latest Products</h2>
+        <a href="#latest-products">Just Added <b>→</b></a>
+      </div>
+      <div class="product-grid" id="latest-product-grid">
+        <article class="product-card" data-name="Motion Track Pants" data-category="Pants">
+          <div class="product-image"><img src="https://underarmour.scene7.com/is/image/Underarmour/PS1386978-001_HF?bgc=f0f0f0&cache=on%2Con&fmt=jpg&hei=1950&qlt=85&resMode=sharp2&rp=standard-0pad%7CpdpZoomDesktop&scl=0.72&size=1500%2C1500&wid=1836" alt="Black track pants"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">TRAINING / MEN</p><h3>Motion Track Pants</h3><div class="rating">★★★★☆ <span>(61)</span></div><p class="price">$48.00</p></div>
+        </article>
+        <article class="product-card" data-name="Redline Performance Hoodie" data-category="Hoodies">
+          <div class="product-image"><img src="https://www.prodirectsport.com/cdn/shop/files/1007276_main.jpg?v=1774350877" alt="Red performance hoodie"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">LIFESTYLE / UNISEX</p><h3>Redline Performance Hoodie</h3><div class="rating">★★★★★ <span>(112)</span></div><p class="price">$55.00</p></div>
+        </article>
+        <article class="product-card" data-name="Velocity Track Jacket" data-category="Jackets">
+          <div class="product-image"><img src="https://assets.adidas.com/images/w_1200%2Ch_1200%2Cf_auto%2Cq_auto%3Asensitive/ce419581df284bc08616ad2a00801225_9366/essentials-warm-up-3-stripes-track-jacket.jpg" alt="Black sportswear jacket"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">TRAINING / UNISEX</p><h3>Velocity Track Jacket</h3><div class="rating">★★★★★ <span>(31)</span></div><p class="price">$68.00</p></div>
+        </article>
+        <article class="product-card" data-name="SprintPro Running Shoes" data-category="Shoes">
+          <div class="product-image"><img src="https://cdn.media.amplience.net/i/mrpricegroup/07_105910021_SI_00" alt="Black and red running shoes"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">RUNNING / WOMEN</p><h3>SprintPro Running Shoes</h3><div class="rating">★★★★★ <span>(29)</span></div><p class="price">$84.00</p></div>
+        </article>
+        <article class="product-card" data-name="StudioFlex Zip Hoodie" data-category="Hoodies">
+          <div class="product-image"><img src="https://www.smartexapparel.com/hires/101WHT_032822120412.png" alt="White performance hoodie"><button class="wishlist" aria-label="Add to wishlist">♡</button><button class="quick-add">QUICK ADD +</button></div>
+          <div class="product-info"><p class="product-category">LIFESTYLE / WOMEN</p><h3>StudioFlex Zip Hoodie</h3><div class="rating">★★★★★ <span>(17)</span></div><p class="price">$62.00</p></div>
+        </article>
+      </div>
+    </section>
+
+<section class="newsletter">
+      <div><p class="eyebrow">JOIN THE MOVEMENT</p><h2>READY FOR YOUR NEXT REP?</h2><p>Get training inspiration and exclusive drops in your inbox.</p></div>
+      <form id="newsletter-form"><input type="email" placeholder="Your email address" required><button type="submit">SUBSCRIBE →</button></form>
+    </section>
+  </main>
+
+  <footer id="account">
+    <div class="footer-brand"><a class="brand" href="#"><span class="brand-mark">▲</span><span>SPORTIX</span></a><p>Move with purpose. Train with confidence. Find your next favorite piece of performance wear.</p></div>
+    <div><h3>SHOP</h3><a href="#categories">Men</a><a href="#categories">Women</a><a href="#categories">Shoes</a><a href="#products">New Arrivals</a></div>
+    <div><h3>HELP</h3><a href="#account">Contact Us</a><a href="#account">Shipping & Returns</a><a href="#account">Size Guide</a><a href="#account">FAQs</a></div>
+    <div><h3>FOLLOW US</h3><div class="socials"><a href="#">IG</a><a href="#">FB</a><a href="#">X</a><a href="#">YT</a></div><p class="footer-note">Built for every version of you.</p></div>
+    <div class="copyright">© 2026 SPORTIX. All rights reserved. <span>Privacy Policy&nbsp;&nbsp; | &nbsp;&nbsp;Terms & Conditions</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
